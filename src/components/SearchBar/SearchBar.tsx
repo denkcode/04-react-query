@@ -5,7 +5,7 @@ interface SearchBarProps {
 }
 
 const SearchBar = ({ onSubmit }: SearchBarProps) => {
-  const hendleSubmit = (formData: FormData) => {
+  const handleSubmit = (formData: FormData) => {
     const query = formData.get("query") as string;
     if (!query.trim()) {
       toast.error("Please enter your search query.");
@@ -27,7 +27,7 @@ const SearchBar = ({ onSubmit }: SearchBarProps) => {
         >
           Powered by TMDB{" "}
         </a>{" "}
-        <form className={styles.form} action={hendleSubmit}>
+        <form className={styles.form} action={handleSubmit}>
           {" "}
           <input
             className={styles.input}
